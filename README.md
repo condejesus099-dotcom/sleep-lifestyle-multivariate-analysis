@@ -2,7 +2,7 @@
 
 Proyecto de la experiencia educativa **Métodos Multivariados** (Ingeniería en Ciencia de Datos — Universidad Veracruzana), enfocado en identificar patrones latentes entre hábitos diarios, indicadores cardiovasculares y trastornos del sueño.
 
-## Integrantes y Docente
+## Integrantes 
 * **Autores:** Jesús Eduardo Conde Flores y Max Salazar
 
 ## Contenido del Repositorio
